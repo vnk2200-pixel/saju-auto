@@ -62,6 +62,16 @@ details p{margin:8px 0;color:#4d443e;font-size:15px}
 .free h2{margin:0 0 4px;font-size:20px}
 .free .sub{margin:0 0 12px;color:var(--muted);font-size:14px}
 .freebtn{background:var(--gold);color:#2b2100;margin-top:12px;font-size:17px;padding:15px}
+.ddi{margin-top:14px}
+.ddi-q{font-weight:700;margin:0 0 8px}
+.ddi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.ddi-grid button{border:1px solid var(--line);background:#fff;border-radius:12px;padding:8px 2px;font-size:14px;cursor:pointer}
+.ddi-grid button b{display:block;font-size:24px}
+.ddi-grid button.on{border-color:#c0392b;background:#fff3f0}
+.ddi-out{margin-top:10px;padding:14px;border-radius:14px;background:#fff8ee;border:1px solid #f1d7b5}
+.ddi-out h3{margin:0 0 6px;font-size:18px}
+.ddi-out p{margin:0 0 10px;line-height:1.6}
+.ddi-out .freebtn{margin-top:4px}
 .taste{margin-top:16px;border-top:1px dashed var(--line);padding-top:16px}
 .taste h3{margin:0 0 8px;font-size:18px}
 .taste p{line-height:1.75;margin:0 0 10px}
@@ -82,17 +92,22 @@ footer{margin-top:20px;background:var(--card);border:1px solid var(--line);borde
   <div class="brand">🔮 러브 오라클 · 2027 정미년 신년운세</div>
   <h1>2027년 새해,<br>나의 행운은?</h1>
   <p>새해에 찾아올 인연, 재물, 취업·이직, 이사까지. 생년월일로 2027년 한 해의 흐름을 미리 확인해 보세요. 연애운은 무료로 먼저 볼 수 있어요.</p>
+  <div class="ddi">
+    <p class="ddi-q">👇 내 띠를 눌러 보세요</p>
+    <div class="ddi-grid" id="ddiGrid"></div>
+    <div class="ddi-out" id="ddiOut" hidden></div>
+  </div>
   <div class="steps"><span>① 무료로 먼저 보기</span><span>② 더 궁금하면 이어 보기</span><span>③ 결제 즉시 결과 확인</span></div>
 </section>
 
 <section class="free" id="freeBox">
   <h2>🔮 무료로 먼저 보기</h2>
-  <p class="sub">생년월일만 넣으면 나의 연애 성향과 2027년 인연의 기운을 바로 보여 드려요. 결제 없이 무료예요.</p>
+  <p class="sub">띠는 사주의 한 조각이에요. 생년월일을 넣으면 <b>나만의 2027년 흐름</b>과 인연·재물운을 바로 보여 드려요. 결제 없이 무료예요.</p>
   <div id="fme"></div>
   <label class="chk"><input id="fagree" type="checkbox">
     <span>만 19세 이상이며, 풀이 계산을 위한 정보(이름·성별·생년월일시) 이용에 동의합니다. 무료 풀이 정보는 저장하지 않습니다.</span></label>
   <p class="err" id="ferr" role="alert" hidden></p>
-  <button class="freebtn" id="freeBtn" type="button">무료로 내 인연 보기</button>
+  <button class="freebtn" id="freeBtn" type="button">무료로 내 2027년 보기</button>
   <div class="taste" id="taste" hidden></div>
 </section>
 
@@ -195,6 +210,20 @@ footer{margin-top:20px;background:var(--card);border:1px solid var(--line);borde
   $("me").innerHTML = personFields("a_");
   $("you").innerHTML = personFields("b_");
   $("fme").innerHTML = personFields("f_");
+  $("f_unknown").checked = true; $("f_time").disabled = true;
+  var DDI = [["🐭", "쥐띠", "말 한마디 조심하는 해", "오해가 생기기 쉬워요. 중요한 말은 또박또박."], ["🐮", "소띠", "움직임이 많은 해", "이사·이직은 오히려 기회가 될 수 있어요."], ["🐯", "호랑이띠", "실력이 드러나는 해", "바쁜 만큼 눈에 띄는 성과가 따라와요."], ["🐰", "토끼띠", "귀인이 돕는 해", "사람 덕을 보고, 지난 마음고생을 정리해요."], ["🐲", "용띠", "동료가 생기는 해", "혼자보다 마음 맞는 한 사람과 함께할 때 수월해요."], ["🐍", "뱀띠", "활발해지는 해", "사람도 일도 늘어나요. 말로 한 약속은 적어 두기."], ["🐴", "말띠", "인연운이 가장 따뜻한 해", "좋은 사람이 먼저 다가오면 재지 말고 잡으세요."], ["🐑", "양띠", "내 띠의 해", "나를 돌아보고 정리하면 한결 가벼워져요."], ["🐵", "원숭이띠", "도움이 들어오는 해", "돈이 들어오면 반은 묶어 두세요."], ["🐔", "닭띠", "차곡차곡 쌓이는 해", "작은 약속을 지키면 신용으로 돌아와요."], ["🐶", "개띠", "한 박자 천천히 가는 해", "서류·계약은 한 번 더 꼼꼼히 보세요."], ["🐷", "돼지띠", "귀인이 돕는 해", "내 사람을 챙길수록 하반기가 가벼워져요."]];
+  $("ddiGrid").innerHTML = DDI.map(function(d, i){ return '<button type="button" data-i="'+i+'"><b>'+d[0]+'</b>'+d[1]+'</button>'; }).join("");
+  $("ddiGrid").addEventListener("click", function(e){
+    var b = e.target.closest("button"); if (!b) return;
+    var d = DDI[+b.getAttribute("data-i")];
+    [].forEach.call($("ddiGrid").children, function(x){ x.classList.toggle("on", x === b); });
+    $("ddiOut").innerHTML = '<h3>'+d[0]+' '+esc(d[1])+' · '+esc(d[2])+'</h3><p>'+esc(d[3])+'</p>' +
+      '<p>그런데 같은 띠라도 태어난 달과 날에 따라 2027년 흐름이 꽤 달라요. 내 생년월일로 보면 인연·재물이 좋은 달까지 보여요.</p>' +
+      '<button class="freebtn" type="button" id="ddiGo">무료로 내 2027년 자세히 보기 ↓</button>';
+    $("ddiOut").hidden = false;
+    $("ddiGo").addEventListener("click", function(){ $("freeBox").scrollIntoView({behavior:"smooth"}); setTimeout(function(){ $("f_birth").focus(); }, 500); });
+    try { fetch("/api/kr/tap", {method:"POST", headers:{"Content-Type":"application/json"}, body:"{}"}); } catch(_) {}
+  });
   ["a_","b_","f_"].forEach(function(p){
     $(p+"unknown").addEventListener("change", function(){
       $(p+"time").disabled = this.checked;
@@ -340,9 +369,9 @@ footer{margin-top:20px;background:var(--card);border:1px solid var(--line);borde
     post("/api/kr/free", {person: readPerson(p), agree: true}).then(function(d){
       var t = d.taste;
       var html = '<h3>'+esc(t.title)+'</h3>' + t.paras.map(function(x){ return '<p>'+esc(x)+'</p>'; }).join("") +
-        '<p><b>'+esc(t.name)+'님의 인연 흐름에서 더 볼 수 있는 이야기</b></p>' +
+        '<p><b>'+esc(t.name)+'님의 2027년, 더 볼 수 있는 이야기</b></p>' +
         '<ul class="lock">' + t.locked.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("") + '</ul>' +
-        (t.good_count ? '<p class="blur" aria-hidden="true">인연의 기운이 좋은 달은 ○월, ○○월입니다. 이 시기에는…</p>' : '') +
+        (t.good_count ? '<p class="blur" aria-hidden="true">인연이 들어오는 달은 ○월, 돈이 모이는 달은 ○○월입니다. 이 시기에는…</p>' : '') +
         '<button class="freebtn" id="moreBtn" type="button">9,900원으로 전체 풀이 보기</button>' +
         '<p class="hint">카카오페이로 결제하면 바로 이 화면에서 전체 풀이가 열려요.</p>' +
         '<button class="sharebtn" id="shareBtn" type="button">💬 친구에게 무료 사주 알려 주기</button>' +
@@ -351,7 +380,7 @@ footer{margin-top:20px;background:var(--card);border:1px solid var(--line);borde
       $("taste").scrollIntoView({behavior:"smooth", block:"start"});
       $("shareBtn").addEventListener("click", function(){
         var url = location.origin + "/?from=share";
-        var text = "나는 '" + t.title.split("은 ").slice(1).join("은 ") + "' 타입이래 🔮\n2027년 새해 인연 흐름, 생년월일만 넣으면 무료로 볼 수 있어. 너도 한번 봐 봐!";
+        var text = "내 2027년 운세 봤는데 꽤 맞는 것 같아 🔮\n생년월일만 넣으면 무료로 볼 수 있어. 너도 한번 봐 봐!";
         function done(m){ $("shareMsg").textContent = m; $("shareMsg").hidden = false; }
         if (navigator.share) {
           navigator.share({title: "2027 새해, 나의 행운은?", text: text, url: url}).catch(function(){});
@@ -365,7 +394,7 @@ footer{margin-top:20px;background:var(--card);border:1px solid var(--line);borde
         var i = 0; cfg.products.forEach(function(x, j){ if (x.id === "love") i = j; });
         choose(i);
       });
-    }).catch(function(e){ freeErr(e.message); }).then(function(){ btn.disabled = false; btn.textContent = "무료로 내 인연 보기"; });
+    }).catch(function(e){ freeErr(e.message); }).then(function(){ btn.disabled = false; btn.textContent = "무료로 내 2027년 보기"; });
   });
 
   $("previewBtn").addEventListener("click", function(){

@@ -495,18 +495,21 @@ def birth_label(info):
 def free_taste(person_a):
     A = build_person(person_a)
     a = A["a"]
-    dm = T.DAY_MASTER[a["day_stem"]]
-    months = best_months(a, "love")
+    yg = T.YEAR_GOD[year_god(a)]
+    months_love = best_months(a, "love")
+    months_money = best_months(a, "money")
+    first = yg["love"].split(". ")[0].rstrip(".") + "."
+    money = yg["money"].split(". ")[0].rstrip(".") + "."
     return {
         "name": A["name"],
         "animal": a["animal"] + "띠",
-        "title": nim(A) + "은 " + dm["title"],
-        "paras": [dm["love"], love_star(A)],
-        "good_count": len(months),
+        "title": nim(A) + "의 2027년은 '" + yg["key"] + "'입니다",
+        "paras": [yg["overview"], "💕 인연: " + first, "💰 재물: " + money],
+        "good_count": len(months_love) + len(months_money),
         "locked": [
-            "인연의 기운이 좋은 달" + (" " + str(len(months)) + "곳" if months else ""),
-            "다가오는 2027년, 나의 인연 흐름",
-            "인연을 부르는 행운의 색과 방향",
+            "2027년 인연이 들어오는 달" + (" " + str(len(months_love)) + "곳" if months_love else ""),
+            "2027년 돈이 모이는 달과 조심할 달" + (" " + str(len(months_money)) + "곳" if months_money else ""),
+            "나에게 맞는 인연의 모습과 행운의 색·방향",
         ],
     }
 

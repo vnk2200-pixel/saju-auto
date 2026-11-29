@@ -111,7 +111,7 @@ def _from_of(referer):
 def stat_add(event, who="", referer=""):
     day = _kst_day()
     with _STATS_LOCK:
-        d = _STATS.setdefault(day, {"방문": 0, "방문자": 0, "무료사주": 0, "결제시작": 0, "결제완료": 0, "들어온곳": {}})
+        d = _STATS.setdefault(day, {"방문": 0, "방문자": 0, "띠클릭": 0, "무료사주": 0, "결제시작": 0, "결제완료": 0, "들어온곳": {}})
         if who:
             seen = _STATS_SEEN.setdefault(day + event, set())
             if who in seen:
@@ -944,7 +944,7 @@ class SajuHandler(BaseHTTPRequestHandler):
             self._handle_kr(path, data)
         finally:
             try:
-                event = {"/api/kr/free": "무료사주", "/api/kr/order": "결제시작",
+                event = {"/api/kr/tap": "띠클릭", "/api/kr/free": "무료사주", "/api/kr/order": "결제시작",
                          "/api/kr/confirm": "결제완료", "/api/kr/kakao-approve": "결제완료"}.get(path)
                 if event and getattr(self, "_last_status", 0) == 200:
                     who = self.visitor_id()
@@ -968,6 +968,8 @@ class SajuHandler(BaseHTTPRequestHandler):
                 self.kr_preview(data)
             elif path == "/api/kr/free":
                 self.kr_free(data)
+            elif path == "/api/kr/tap":
+                self.send_json({"status": "success"})
             else:
                 self.kr_error("API endpoint not found.", 404)
         except BadInput as error:
