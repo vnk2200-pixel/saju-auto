@@ -1148,8 +1148,20 @@ class SajuHandler(BaseHTTPRequestHandler):
         """무료 맛보기: 저장하지 않고 계산만 해서 앞부분을 보여 줍니다."""
         if data.get("agree") is not True:
             raise BadInput("만 19세 이상 여부와 개인정보 이용에 동의해 주세요.")
-        person_a = clean_person(data.get("person"), "본인")
-        self.send_json({"status": "success", "taste": readings.free_taste(person_a)})
+        raw = dict(data.get("person") or {})
+        anonymous = not str(raw.get("name", "")).strip()
+        if anonymous:
+            raw["name"] = "회원"
+        if raw.get("gender") not in ("남성", "여성"):
+            raw["gender"] = "여성"
+        if not raw.get("time"):
+            raw["time"] = "모름"
+        person_a = clean_person(raw, "본인")
+        taste = readings.free_taste(person_a)
+        if anonymous:
+            taste["name"] = "나"
+            taste["title"] = taste["title"].replace("회원님의", "나의", 1)
+        self.send_json({"status": "success", "taste": taste})
 
     def kr_preview(self, data):
         given = str(data.get("admin_key", ""))

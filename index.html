@@ -62,6 +62,8 @@ details p{margin:8px 0;color:#4d443e;font-size:15px}
 .free h2{margin:0 0 4px;font-size:20px}
 .free .sub{margin:0 0 12px;color:var(--muted);font-size:14px}
 .freebtn{background:var(--gold);color:#2b2100;margin-top:12px;font-size:17px;padding:15px}
+.more-in{margin:8px 0}
+.more-in summary{cursor:pointer;color:#666;font-size:14px;margin-bottom:8px}
 .ddi{margin-top:14px}
 .ddi-q{font-weight:700;margin:0 0 8px}
 .ddi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
@@ -102,10 +104,10 @@ footer{margin-top:20px;background:var(--card);border:1px solid var(--line);borde
 
 <section class="free" id="freeBox">
   <h2>🔮 무료로 먼저 보기</h2>
-  <p class="sub">띠는 사주의 한 조각이에요. 생년월일을 넣으면 <b>나만의 2027년 흐름</b>과 인연·재물운을 바로 보여 드려요. 결제 없이 무료예요.</p>
+  <p class="sub">띠는 사주의 한 조각이에요. <b>생년월일 하나만</b> 넣으면 <b>나만의 2027년 흐름</b>과 인연·재물운을 바로 보여 드려요. 결제 없이 무료예요.</p>
   <div id="fme"></div>
   <label class="chk"><input id="fagree" type="checkbox">
-    <span>만 19세 이상이며, 풀이 계산을 위한 정보(이름·성별·생년월일시) 이용에 동의합니다. 무료 풀이 정보는 저장하지 않습니다.</span></label>
+    <span>만 19세 이상이며, 풀이 계산을 위해 입력한 정보 이용에 동의합니다. 무료 풀이 정보는 저장하지 않습니다.</span></label>
   <p class="err" id="ferr" role="alert" hidden></p>
   <button class="freebtn" id="freeBtn" type="button">무료로 내 2027년 보기</button>
   <div class="taste" id="taste" hidden></div>
@@ -211,6 +213,15 @@ footer{margin-top:20px;background:var(--card);border:1px solid var(--line);borde
   $("you").innerHTML = personFields("b_");
   $("fme").innerHTML = personFields("f_");
   $("f_unknown").checked = true; $("f_time").disabled = true;
+  (function(){
+    var box = $("fme"), rows = box.children, extra = document.createElement("details");
+    extra.className = "more-in";
+    extra.innerHTML = '<summary>더 정확하게 보기 (선택: 이름·성별·출생시간)</summary>';
+    var first = rows[0], time = rows[2];
+    box.insertBefore(rows[1], first);
+    extra.appendChild(first); extra.appendChild(time);
+    box.appendChild(extra);
+  })();
   var DDI = [["🐭", "쥐띠", "말 한마디 조심하는 해", "오해가 생기기 쉬워요. 중요한 말은 또박또박."], ["🐮", "소띠", "움직임이 많은 해", "이사·이직은 오히려 기회가 될 수 있어요."], ["🐯", "호랑이띠", "실력이 드러나는 해", "바쁜 만큼 눈에 띄는 성과가 따라와요."], ["🐰", "토끼띠", "귀인이 돕는 해", "사람 덕을 보고, 지난 마음고생을 정리해요."], ["🐲", "용띠", "동료가 생기는 해", "혼자보다 마음 맞는 한 사람과 함께할 때 수월해요."], ["🐍", "뱀띠", "활발해지는 해", "사람도 일도 늘어나요. 말로 한 약속은 적어 두기."], ["🐴", "말띠", "인연운이 가장 따뜻한 해", "좋은 사람이 먼저 다가오면 재지 말고 잡으세요."], ["🐑", "양띠", "내 띠의 해", "나를 돌아보고 정리하면 한결 가벼워져요."], ["🐵", "원숭이띠", "도움이 들어오는 해", "돈이 들어오면 반은 묶어 두세요."], ["🐔", "닭띠", "차곡차곡 쌓이는 해", "작은 약속을 지키면 신용으로 돌아와요."], ["🐶", "개띠", "한 박자 천천히 가는 해", "서류·계약은 한 번 더 꼼꼼히 보세요."], ["🐷", "돼지띠", "귀인이 돕는 해", "내 사람을 챙길수록 하반기가 가벼워져요."]];
   $("ddiGrid").innerHTML = DDI.map(function(d, i){ return '<button type="button" data-i="'+i+'"><b>'+d[0]+'</b>'+d[1]+'</button>'; }).join("");
   $("ddiGrid").addEventListener("click", function(e){
@@ -359,20 +370,17 @@ footer{margin-top:20px;background:var(--card);border:1px solid var(--line);borde
 
   $("freeBtn").addEventListener("click", function(){
     var p = "f_";
-    if (!$(p+"name").value.trim()) { freeErr("성함(또는 별명)을 입력해 주세요."); $(p+"name").focus(); return; }
-    if (!$(p+"gender").value) { freeErr("성별을 선택해 주세요."); $(p+"gender").focus(); return; }
     if (!$(p+"birth").value.trim()) { freeErr("생년월일을 입력해 주세요."); $(p+"birth").focus(); return; }
-    if (!$(p+"unknown").checked && !$(p+"time").value) { freeErr("출생시간을 입력하거나 '모름'에 체크해 주세요."); $(p+"time").focus(); return; }
     if (!$("fagree").checked) { freeErr("만 19세 이상 여부와 정보 이용에 동의해 주세요."); return; }
     freeErr("");
     var btn = this; btn.disabled = true; btn.textContent = "풀이 중…";
     post("/api/kr/free", {person: readPerson(p), agree: true}).then(function(d){
       var t = d.taste;
       var html = '<h3>'+esc(t.title)+'</h3>' + t.paras.map(function(x){ return '<p>'+esc(x)+'</p>'; }).join("") +
-        '<p><b>'+esc(t.name)+'님의 2027년, 더 볼 수 있는 이야기</b></p>' +
+        '<p><b>'+(t.name === "나" ? "나의" : esc(t.name)+'님의')+' 2027년, 더 볼 수 있는 이야기</b></p>' +
         '<ul class="lock">' + t.locked.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("") + '</ul>' +
         (t.good_count ? '<p class="blur" aria-hidden="true">인연이 들어오는 달은 ○월, 돈이 모이는 달은 ○○월입니다. 이 시기에는…</p>' : '') +
-        '<button class="freebtn" id="moreBtn" type="button">9,900원으로 전체 풀이 보기</button>' +
+        '<button class="freebtn" id="moreBtn" type="button">3,900원으로 전체 풀이 보기</button>' +
         '<p class="hint">카카오페이로 결제하면 바로 이 화면에서 전체 풀이가 열려요.</p>' +
         '<button class="sharebtn" id="shareBtn" type="button">💬 친구에게 무료 사주 알려 주기</button>' +
         '<p class="hint" id="shareMsg" hidden></p>';
