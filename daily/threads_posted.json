@@ -148,5 +148,15 @@
   ],
   "id": "17943881220391626",
   "error": null
+ },
+ "2026-12-05": {
+  "text": "토요일인데도 머릿속엔 월요일 일이 먼저 오더라고요.\n저만 그런가 했는데 아닌 분들도 많으시죠.\n\n오늘은 계축일, 소의 날이에요.\n쥐띠는 소랑 합이 들고\n뱀띠, 닭띠는 삼합이 들어서\n일 쪽 흐름이 조금 열리는 날이라고 봐요.\n\n그래도 태어난 달이랑 날에 따라 받는 몫은 달라서\n너무 들뜨진 마시고요 ㅎㅎ\n저는 미뤄 둔 메일 하나만 보내 두려고요.",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
