@@ -158,5 +158,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-06": {
+  "text": "연락할까 말까 하다가 하루 보낸 적, 저도 참 많거든요.\n\n오늘은 갑인일, 호랑이의 날이에요.\n돼지띠는 호랑이랑 합이 들어서\n사람 인연이 붙기 쉬운 날이라고 봐요.\n\n원숭이띠는 충이 들어서\n좋아하는 사람 앞에선 말을 한 번 더 골라 보면 좋겠어요.\n마음이 급하면 말이 먼저 나가더라고요.\n\n띠가 달라도 태어난 달에 따라 결은 또 다르니\n오늘은 천천히 가요 ㅎㅎ\n\n내 사주가 궁금하면 프로필 링크 한번 들러 주세요.",
+  "source": "claude",
+  "link": true,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
