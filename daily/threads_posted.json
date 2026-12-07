@@ -168,5 +168,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-07": {
+  "text": "월요일 아침부터 괜히 따뜻한 국물이 당기더라고요.\n\n오늘은 을묘일, 토끼의 날이에요.\n연애운은 태어난 달에 따라 온도 차가 좀 나는 날이라고 봐요.\n어떤 달에 나신 분은 마음이 슬쩍 통하고\n어떤 달에 나신 분은 말 한마디가 걸리기도 하거든요.\n\n상대가 차갑다 싶어도 내 탓, 네 탓은 아닐 수 있어요.\n오늘은 대답을 한 박자만 늦춰 봐요.\n저도 그게 참 안 됐거든요 ㅎㅎ",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
