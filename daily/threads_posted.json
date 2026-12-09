@@ -188,5 +188,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-09": {
+  "text": "수요일 한가운데라 그런지 몸이 좀 무겁더라고요.\n\n오늘은 정사일, 뱀의 날이에요.\n소띠, 닭띠는 뱀이랑 삼합이 들어서\n일이 손발 맞듯 풀리기 쉽다고 봐요.\n원숭이띠는 합이 들어서 도와주는 사람이 붙기도 하고요.\n\n돈 이야기도 오늘은 좀 순하게 오갈 수 있겠어요.\n그래도 태어난 달이랑 날에 따라 다르니\n너무 들뜨진 마시고요 ㅎㅎ\n저는 오랜만에 안부 전화나 한 통 하려고요.\n\n내 사주가 궁금하면 프로필 링크 한번 들러 주세요.",
+  "source": "claude",
+  "link": true,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
