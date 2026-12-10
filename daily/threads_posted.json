@@ -198,5 +198,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-10": {
+  "text": "속으로만 삼킨 말이 저도 참 많았거든요.\n나중에 보니 그게 나았던 날도 있었고요.\n\n오늘은 무오일, 말의 날이에요.\n쥐띠는 말이랑 충이 들어서\n마음이랑 다르게 말이 나가기 쉽다고 봐요.\n\n좋아하는 사람한테든 가까운 사람한테든\n한 번만 더 골라서 말해 봐요.\n저도 그게 꼭 한 박자 늦더라고요.",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
