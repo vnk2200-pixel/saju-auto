@@ -208,5 +208,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-11": {
+  "text": "말 안 해도 통하는 사람이 가끔 있잖아요.\n저는 그런 사람 앞에선 괜히 말수가 늘더라고요.\n\n오늘은 기미일, 양의 날이에요.\n묘월, 해월, 오월에 나신 분들은\n상대랑 호흡이 맞기 쉬운 날이라고 봐요.\n\n달은 양력 생일이 아니라 절기로 나뉘어서\n생각했던 달이랑 다를 수도 있거든요.\n오늘은 건네는 인사 한마디를 조금 부드럽게 해 봐요 ㅎㅎ",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
