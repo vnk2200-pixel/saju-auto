@@ -218,5 +218,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-12": {
+  "text": "토요일 아침이라 그런지 휴대폰을 괜히 자꾸 들여다보게 되더라고요.\n저만 그런가 싶기도 하고요 ㅎㅎ\n\n오늘은 경신일, 원숭이의 날이에요.\n태어난 날의 기운, 일간에 따라\n어떤 분은 진지한 인연의 기척이 오고\n어떤 분은 건넨 말 한마디가 잘 닿는다고 봐요.\n\n사람이 모이는 날엔 가볍게 넘길 것도 있어야 하더라고요.\n다 받아내려 하지 말고, 천천히 답해 봐요.\n\n내 사주가 궁금하면 프로필 링크 한번 들러 주세요.",
+  "source": "claude",
+  "link": true,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
