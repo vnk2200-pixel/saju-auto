@@ -238,5 +238,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-14": {
+  "text": "지갑 열 일 생기면 괜히 한 번 더 들여다보게 되더라고요 ㅎㅎ\n\n오늘은 임술일, 개의 날이에요.\n토끼띠는 개랑 합이 들어서\n돈 얘기도 도와주는 사람 쪽에서 풀리기 쉽다고 봐요.\n용띠는 충이 들어서\n돈 얘기 오갈 때 말이 앞서지 않게\n조금만 살펴보면 좋겠고요.\n\n같은 날인데 띠마다 온도가 참 다르죠.\n저는 오늘 말수를 좀 줄여 보려고요.",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
