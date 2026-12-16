@@ -250,7 +250,7 @@
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  },
  "2026-12-16": {
-  "text": "달력이 이제 얼마 안 남았더라고요.\n이맘때면 지난 일이 괜히 자꾸 떠올라요.\n\n오늘은 갑자일, 쥐의 날이에요.\n같은 날이어도 태어난 날의 기운, 일간에 따라\n들어오는 결이 다르다고 봐요.\n\n경금, 신금은 재물 쪽 기운이 들어오고\n무토, 기토는 인연이랑 책임 쪽이 건드려진다고요.\n저는 이게 볼수록 신기하더라고요 ㅎㅎ\n\n내 일간이 뭔지 알아 두면\n새해가 조금은 덜 막막할지도 모르겠어요.",
+  "text": "새해 소원 적다 보면\n연애랑 돈 얘기가 꼭 끼더라고요 ㅎㅎ\n저도 그랬고요.\n\n오늘은 갑자일, 쥐의 날이에요.\n띠보다는 태어난 날의 기운, 일간에 따라\n들어오는 결이 달라진다고 봐요.\n\n사람이 모이는 쪽인 분도 있고\n실속부터 챙기게 되는 분도 있고\n말로 풀어내는 쪽인 분도 있고요.\n\n내 일간이 뭔지 모르고 지나가는 분이 많더라고요.\n올해 남은 날, 천천히 마음부터 정리해 봐요.",
   "source": "claude",
   "link": false,
   "checks": [
