@@ -278,5 +278,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-19": {
+  "text": "주말인데도 월요일 일이 슬쩍 떠오를 때가 있더라고요.\n저도 그래요.\n\n오늘은 정묘일, 토끼의 날이에요.\n태어난 달이 미월이나 해월이면\n일이 손발 맞듯 풀리기 쉽다고 봐요.\n유월인 분은 말이 조금 엇갈릴 수 있으니\n천천히 말해 보면 좋겠고요.\n\n그래도 오늘은 쉬는 날이니까\n일 생각은 살짝 내려놔도 괜찮을 거예요 ㅎㅎ",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
