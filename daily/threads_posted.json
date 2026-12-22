@@ -308,5 +308,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-22": {
+  "text": "연말 되면 사람 만나서\n돈 얘기 오갈 일이 괜히 늘더라고요.\n저는 그게 참 어렵더라고요.\n\n오늘은 경오일, 말의 날이에요.\n쥐띠는 말이랑 충이 들어서\n돈 얘기를 하다 말이 엇갈리기 쉽다고 봐요.\n\n큰일은 아니고요,\n한 박자만 늦춰서 말해 보면 좋겠다는 정도예요.\n다른 띠 분들은 편하게 보내세요 ㅎㅎ",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
