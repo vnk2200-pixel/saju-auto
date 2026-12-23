@@ -318,5 +318,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-23": {
+  "text": "수요일 한가운데쯤 되면\n지갑 사정이 슬쩍 떠오르더라고요.\n저만 그런가요 ㅎㅎ\n\n오늘은 신미일, 양의 날이에요.\n양력 3월 6일~4월 4일, 11월 7일~12월 6일에 태어난 분들은\n일이 손발 맞듯 풀리기 쉽다고 봐요.\n\n12월 7일~2월 3일, 10월 8일~11월 6일 분들은\n돈 얘기 할 때 한 번만 더 확인해 보면 좋겠고요.\n참고만 하세요.",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
