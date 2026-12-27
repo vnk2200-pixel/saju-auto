@@ -358,5 +358,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-27": {
+  "text": "일요일 오후엔 괜히\n휴대폰을 자꾸 들여다보게 되더라고요.\n저만 그런 건 아니겠죠 ㅎㅎ\n\n오늘은 을해일, 돼지의 날이에요.\n인월, 묘월에 태어난 분들은\n오랜만에 안부가 닿거나 도움이 붙기 쉬운 흐름이라고 봐요.\n\n태어난 달은 양력 생일이 아니라 절기로 나누거든요.\n생일이 달 바뀌는 즈음이면 한 번 확인해 보세요.\n반가운 이름이 뜨면 천천히 답해 주시고요.\n\n내 사주가 궁금하면 프로필 링크 한번 들러 주세요.",
+  "source": "claude",
+  "link": true,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
