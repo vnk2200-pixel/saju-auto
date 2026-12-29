@@ -378,5 +378,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-29": {
+  "text": "화요일 아침에 커피 내리다가\n올해가 사흘 남았구나 싶었어요.\n\n오늘은 정축일, 소의 날이에요.\n쥐띠는 소와 합이 들고\n뱀띠, 닭띠는 삼합으로 이어져서\n도움이나 협력이 붙기 쉬운 날이라고 봐요.\n\n돈 흐름도 결국 사람 사이에서 시작되더라고요.\n세 띠가 아니어도 서운해 마세요 ㅎㅎ\n저는 밥 한 끼 같이할 분 떠올려 보려고요.",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
