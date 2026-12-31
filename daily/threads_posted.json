@@ -398,5 +398,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2026-12-31": {
+  "text": "올해가 오늘로 끝이라니\n아직도 실감이 잘 안 나요.\n\n오늘은 기묘일, 토끼의 날이에요.\n태어난 달로 보면 미월, 해월생은\n일이 손발 맞듯 풀리기 쉬운 날이라고 봐요.\n\n같은 달생이어도 사람마다 결은 조금씩 달라요.\n그래도 미뤄 둔 마무리가 있다면\n오늘 슬쩍 건드려 보셔도 좋겠어요 ㅎㅎ\n저는 묵은 서랍 하나 비우고 새해 맞으려고요.",
+  "source": "claude",
+  "link": false,
+  "checks": [
+   "통과"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
