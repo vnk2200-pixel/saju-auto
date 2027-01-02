@@ -1,0 +1,33 @@
+{
+  "hook": "신사일, 합이 드는 띠가 따로 있어요",
+  "slides": [
+    "오늘은 신사일, 뱀의 날입니다",
+    "소띠, 원숭이띠, 닭띠에게 합이 들어와요",
+    "기다리던 소식이 붙기 쉬운 흐름",
+    "돼지띠는 말 한마디만 아껴 주세요",
+    "그런데 같은 띠라도 태어난 날에 따라 달라요",
+    "내 사주는 어떤지, 프로필 링크에서 내 사주 무료로 확인"
+  ],
+  "caption": "오늘은 신사일입니다. 뱀와 합이 드는 띠는 소띠, 원숭이띠, 닭띠. 돼지띠는 오늘 충이 드니 말과 이동을 조심하면 좋아요. 같은 띠라도 태어난 달과 날에 따라 흐름이 달라지니, 프로필 링크에서 내 사주 무료로 확인하세요.",
+  "hashtags": [
+    "#사주",
+    "#오늘의운세",
+    "#띠별운세",
+    "#일직장운",
+    "#명리학",
+    "#일진",
+    "#운세",
+    "#사주풀이"
+  ],
+  "date": "2027-01-02",
+  "day_name": "신사일",
+  "day_animal": "뱀",
+  "day_element": 3,
+  "format": "띠별",
+  "theme": "일·직장운",
+  "style": "반전이 있는 방식(좋은 줄 알았는데 한 가지만 조심)",
+  "source": "fallback",
+  "checks": [
+    "AI 오류 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i"
+  ]
+}
