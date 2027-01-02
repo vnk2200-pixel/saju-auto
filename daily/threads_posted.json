@@ -418,5 +418,15 @@
   ],
   "id": null,
   "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
+ },
+ "2027-01-02": {
+  "text": "요즘 일·직장운 궁금해하시는 분들 많더라고요.\n저도 사주 보면서 알게 된 게\n안 될 때는 다 이유가 있고\n될 때는 또 술술 풀린다는 거예요.\n오늘 신사일, 조금만 더 버텨 봐요.\n\n내 사주가 궁금하면 프로필 링크 한번 들러 주세요.",
+  "source": "fallback",
+  "link": true,
+  "checks": [
+   "AI 오류 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_i"
+  ],
+  "id": null,
+  "error": "HTTP 400: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190/0) → 토큰이 만료됐을 수 있어요. Meta 개발자에서 새 토큰을 만들어 GitHub 금고 THREADS_TOKEN을 바꿔 주세요."
  }
 }
